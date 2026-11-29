@@ -18,5 +18,18 @@
   "sinds": "2026-09-26",
   "reden": "product niet meer te installeren: apps.shopify.com/preorder-now meldt 'This app is not currently available on the Shopify App Store', de app ontbreekt in de uitgeverslijst van Stay Tuned en de Install-knop op zenpire.tech wijst naar diezelfde onbeschikbare listing. Het Staytuned-programma loopt nog; alleen dit product is weg.",
   "bron": "eigen meting 26 sep 2026 (zie ops/quarantine.json); de-listen op besluit van Daan, 26 sep 2026"
+ },
+ {
+  "name": "Helm",
+  "category": "Analytics",
+  "domain": "pactai.app",
+  "desc": "Shopify business-intelligence app (sold on the vendor's own site under the GrowGiant brand, by PactAI, LLC of Texas) that reads Shopify, QuickBooks Online, Meta Ads, Google Ads and GA4 together and flags what is costing money: discount and pricing drift, unexplained cost movements, inventory risk, ad performance deteriorating beyond normal variation, and sales anomalies against day, week, month and last year. Adds a drag-and-drop KPI dashboard, scenario modelling and a recurring management review. Integrations are read-only; the listing requests view permissions only. Launched 7 September 2026, still no reviews as of 16 Sep 2026.",
+  "link": "https://pactai.app/",
+  "platform": "shopify",
+  "brand": "Helm (GrowGiant)",
+  "sinds": "2026-11-29",
+  "reden": "product weg: apps.shopify.com/helm meldt op 28 en 29 nov 2026 'This app is not currently available on the Shopify App Store' (listing GrowGiant, developer Helm); pactai.app en growgiant.ai geven een time-out. Geen koopbaar product meer. Snoei akkoord CEO 29 nov 2026 (B-20261129-ceo-ronde, ceo/inbox/snoei-voorstel-20261129.md).",
+  "bron": "eigen meting 28+29 nov (verrijking blok 3 + tweede lezing), snoei-akkoord CEO",
+  "gesnoeid": "/b2b/helm-review/"
  }
 ]
