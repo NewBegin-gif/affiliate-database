@@ -5220,5 +5220,12 @@
   "domain": "wisestamp.com",
   "desc": "Email signature maker for individuals and teams: design a branded signature from templates and install it in Gmail or Outlook, with directory sync and banners on team plans.",
   "link": "https://www.wisestamp.com/"
+ },
+ {
+  "name": "Mozello",
+  "category": "Website Builders",
+  "domain": "mozello.com",
+  "desc": "Website builder with an AI assistant that drafts a home page from a short brief, a free plan on a mozellosite.com address, and paid plans with a free domain name and an online store.",
+  "link": "https://mozello.com/"
  }
 ]
