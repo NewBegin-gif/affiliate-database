@@ -5215,5 +5215,19 @@
   "desc": "Shopify app that gets video reviews from real US shoppers who order your product with a free code, with a free first campaign of up to 10 videos.",
   "link": "https://app.reviewers.com/rvs-app/marketingandsalessoftware",
   "platform": "shopify"
+ },
+ {
+  "name": "Guideflow",
+  "category": "Sales & CRM",
+  "domain": "guideflow.com",
+  "desc": "Interactive product demo builder: turn screenshots, video or slides into a clickable demo with hotspots, share it by link or embed, and add lead forms and analytics on paid plans.",
+  "link": "https://guideflow.com/?red=aibuil"
+ },
+ {
+  "name": "WiseStamp",
+  "category": "IT & Productivity",
+  "domain": "wisestamp.com",
+  "desc": "Email signature maker for individuals and teams: design a branded signature from templates and install it in Gmail or Outlook, with directory sync and banners on team plans.",
+  "link": "https://www.wisestamp.com/"
  }
 ]
