@@ -441,7 +441,7 @@
   "category": "E-commerce",
   "domain": "effectify.io",
   "desc": "Shopify fraud filter that blocks visitors and orders by country, IP (v4 and v6), email, name, address and phone, with an AI bot blocker for TOR, proxy and VPN traffic that gets past reCAPTCHA, country redirects, a right-click blocker and visitor analytics. Not sold to Shopify Plus stores.",
-  "link": "https://platform.shoffi.app/r/rl_I3K3306i",
+  "link": "https://effectify.io/",
   "platform": "shopify"
  },
  {
@@ -701,7 +701,8 @@
   "category": "Marketing",
   "domain": "cloro.dev",
   "link": "https://cloro.dev?fpr=d3dq9l",
-  "desc": "API that reads AI search engines (ChatGPT, Gemini, Google AI Mode, Bing AI Mode, AI Overview and Google Search) and returns the sources and citations behind every query as structured JSON."
+  "desc": "API that reads AI search engines (ChatGPT, Gemini, Google AI Mode, Bing AI Mode, AI Overview and Google Search) and returns the sources and citations behind every query as structured JSON.",
+  "brand": "cloro"
  },
  {
   "name": "Close",
@@ -1480,7 +1481,7 @@
   "category": "E-commerce",
   "domain": "effectify.io",
   "desc": "Shopify app that drops your own logo, or snow, hearts and dozens of holiday presets, down the storefront, with a marquee slider for partner, payment and press logos and an AI logo maker for the artwork.",
-  "link": "https://platform.shoffi.app/r/rl_ow1RPnmR",
+  "link": "https://effectify.io/",
   "platform": "shopify"
  },
  {
@@ -2439,7 +2440,7 @@
   "domain": "effectify.io",
   "category": "E-commerce",
   "desc": "Three Shopify urgency apps (low stock counter, countdown timer and live visitors counter) that read real data but let you choose which true number the shopper sees.",
-  "link": "https://platform.shoffi.app/r/rl_ylAWuNjW",
+  "link": "https://effectify.io/",
   "platform": "shopify"
  },
  {
@@ -2447,7 +2448,7 @@
   "category": "E-commerce",
   "domain": "effectify.io",
   "desc": "Free Shopify app from Effectify that adds a customizable floating back-to-top button and, optionally, infinite scroll on collection pages, with no code and no paid tier. The button is a safe convenience; the infinite scroll replaces the paginated collection URLs crawlers use, so it is a merchandising decision rather than a styling one.",
-  "link": "https://platform.shoffi.app/r/rl_nRCzw16P",
+  "link": "https://effectify.io/",
   "platform": "shopify"
  },
  {
@@ -3002,7 +3003,7 @@
   "domain": "effectify.io",
   "category": "Marketing",
   "desc": "Shopify app for Meta and TikTok pixels, with unlimited pixels, product-level scoping and server-side Events API tracking on one flat plan.",
-  "link": "https://platform.shoffi.app/r/rl_Iy5GxUnu",
+  "link": "https://effectify.io/",
   "platform": "shopify"
  },
  {
@@ -3010,7 +3011,7 @@
   "category": "E-commerce",
   "domain": "effectify.io",
   "desc": "Shopify app that puts a mandatory “I agree to the terms” checkbox on the cart and on the Buy It Now, PayPal and Apple Pay express buttons, logs the consent timestamp against the order, and can show it only for chosen products or countries for GDPR and age gates.",
-  "link": "https://platform.shoffi.app/r/rl_1Hn8jwo7",
+  "link": "https://effectify.io/",
   "platform": "shopify"
  },
  {
@@ -3233,7 +3234,7 @@
   "domain": "effectify.io",
   "category": "E-commerce",
   "desc": "Shopify store locator on Google Maps with no API key needed, priced by location count rather than by feature: the paid tiers add locations and nothing else, and it also works with Apple Maps and Mapbox.",
-  "link": "https://platform.shoffi.app/r/rl_h7orAJ1n",
+  "link": "https://effectify.io/",
   "platform": "shopify"
  },
  {
@@ -3414,7 +3415,7 @@
   "category": "E-commerce",
   "domain": "effectify.io",
   "desc": "Shopify gift app that adds paid or free gift wrap, gift boxes, greeting cards, a gift message and a price-hiding gift receipt to the product page, cart or Plus checkout, and tags those orders automatically for fulfilment.",
-  "link": "https://platform.shoffi.app/r/rl_RUzMuiqS",
+  "link": "https://effectify.io/",
   "platform": "shopify"
  },
  {
@@ -3461,7 +3462,7 @@
   "category": "E-commerce",
   "domain": "effectify.io",
   "desc": "Shopify app that plays a track of your choice in the background of a storefront, with control over the player's colour, size, position, volume, loop and autoplay, and sources ranging from an uploaded MP3 to Spotify, SoundCloud, Apple Music and YouTube formats. Built for Shopify, live since January 2020.",
-  "link": "https://platform.shoffi.app/r/rl_jdqfGPsH",
+  "link": "https://effectify.io/",
   "platform": "shopify"
  },
  {
@@ -3476,7 +3477,7 @@
   "category": "E-commerce",
   "domain": "effectify.io",
   "desc": "Free Shopify app from Effective Apps that puts a sticky add-to-cart bar on product pages and can send the shopper straight to checkout, skipping the cart. It also hides PayPal, Apple Pay or the add-to-cart and buy-now buttons when you want a single path to payment. Free is the only plan and there is no usage meter. Built for Shopify, on the App Store since November 2019.",
-  "link": "https://platform.shoffi.app/r/rl_QNwl6ZDo",
+  "link": "https://effectify.io/",
   "platform": "shopify"
  },
  {
@@ -3484,7 +3485,7 @@
   "category": "Marketing",
   "domain": "effectify.io",
   "desc": "Shopify app from Effective Apps that adds a bar of social media icons and share buttons to storefront pages, covering more than 80 platforms, with a per-platform Follow Us bar, shape and colour options, an animation, a one-click hide for shoppers and a click counter. Built for Shopify, on the App Store since April 2020.",
-  "link": "https://platform.shoffi.app/r/rl_8zZLdiWT",
+  "link": "https://effectify.io/",
   "platform": "shopify"
  },
  {
@@ -3536,7 +3537,7 @@
   "domain": "effectify.io",
   "category": "E-commerce",
   "desc": "Shopify app from Effective Apps that adds customizable warnings (Prop 65 labels, shipping-delay alerts, age-verification and withdrawal disclaimers) to product, cart and checkout pages, as text or pop-ups, targeted globally or by product, collection, country or US state. On the App Store since December 2019.",
-  "link": "https://platform.shoffi.app/r/rl_ovOui0KR",
+  "link": "https://effectify.io/",
   "platform": "shopify"
  },
  {
