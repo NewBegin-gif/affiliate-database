@@ -5256,5 +5256,21 @@
   "domain": "revive.social",
   "desc": "WordPress plugin that automatically shares new and older posts to social networks, with scheduling, message variations and a free version.",
   "link": "https://www.awin1.com/cread.php?awinmid=89361&awinaffid=2880219"
+ },
+ {
+  "name": "Tracking Bridge",
+  "category": "E-commerce",
+  "domain": "apps.shopify.com",
+  "desc": "Shopify app that sends conversions to Meta from the browser pixel and the server through the Conversions API, and merges duplicate events.",
+  "link": "https://platform.shoffi.app/r/rl_ifEG7RCR",
+  "platform": "shopify"
+ },
+ {
+  "name": "Proveway PayPal Tracking Sync",
+  "category": "E-commerce",
+  "domain": "apps.shopify.com",
+  "desc": "Shopify app that sends tracking numbers of orders to PayPal and Stripe, with a customer tracking page and a one click sync of past orders.",
+  "link": "https://platform.shoffi.app/r/rl_OQ5D3Mee",
+  "platform": "shopify"
  }
 ]
