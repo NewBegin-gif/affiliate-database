@@ -5272,5 +5272,20 @@
   "desc": "Shopify app that sends tracking numbers of orders to PayPal and Stripe, with a customer tracking page and a one click sync of past orders.",
   "link": "https://platform.shoffi.app/r/rl_OQ5D3Mee",
   "platform": "shopify"
+ },
+ {
+  "name": "EComposer",
+  "category": "E-commerce",
+  "domain": "apps.shopify.com",
+  "desc": "Shopify page builder with a drag and drop editor, 400+ templates, AI page tools and a free plan, for landing, product, home and blog pages.",
+  "link": "https://intoelite.com/go/ecomposer-live/daniel-akx04",
+  "platform": "shopify"
+ },
+ {
+  "name": "AI Studios",
+  "category": "Content & Media",
+  "domain": "aistudios.com",
+  "desc": "AI avatar video tool that turns a script or one sentence into a presenter video and dubs clips into other languages with lip sync.",
+  "link": "https://www.aistudios.com/"
  }
 ]
