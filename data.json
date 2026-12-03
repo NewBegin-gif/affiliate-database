@@ -5301,5 +5301,12 @@
   "domain": "mangools.com",
   "desc": "Keyword research, SERP, rank tracking and backlink tools in one subscription, with a free plan to try the keyword tool.",
   "link": "https://mangools.com/"
+ },
+ {
+  "name": "Semrush",
+  "category": "SEO & Marketing",
+  "domain": "semrush.com",
+  "desc": "SEO and AI-visibility suite with keyword research, rank tracking and site audits, with a free account to look around.",
+  "link": "https://www.semrush.com/"
  }
 ]
