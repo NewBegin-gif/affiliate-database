@@ -5308,5 +5308,19 @@
   "domain": "semrush.com",
   "desc": "SEO and AI-visibility suite with keyword research, rank tracking and site audits, with a free account to look around.",
   "link": "https://www.semrush.com/"
+ },
+ {
+  "name": "Backlog",
+  "category": "Operations & Workflow",
+  "domain": "backlog.com",
+  "desc": "Project management with tasks, a board, Git and Subversion hosting and Gantt charts on paid plans, free for up to 10 users and 1 project.",
+  "link": "https://backlog.com/"
+ },
+ {
+  "name": "Jobber",
+  "category": "Operations & Workflow",
+  "domain": "getjobber.com",
+  "desc": "Field service software for quotes, invoices, online booking and payments, with a 14-day free trial.",
+  "link": "https://getjobber.com/"
  }
 ]
