@@ -5294,5 +5294,12 @@
   "domain": "playout.video",
   "desc": "Livestream tool that plays your uploaded videos 24/7 to YouTube, Twitch and other platforms, with a free plan to set up a first stream.",
   "link": "https://playout.video/r/aibuilder"
+ },
+ {
+  "name": "Mangools",
+  "category": "SEO & Marketing",
+  "domain": "mangools.com",
+  "desc": "Keyword research, SERP, rank tracking and backlink tools in one subscription, with a free plan to try the keyword tool.",
+  "link": "https://mangools.com/"
  }
 ]
