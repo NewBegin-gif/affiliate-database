@@ -1172,7 +1172,7 @@
  {
   "name": "Flatpay",
   "domain": "flatpay.com",
-  "link": "https://try.flatpay.com/cvoy8rottjop",
+  "link": "https://www.flatpay.com",
   "category": "Financial Operations",
   "desc": "Card terminals, POS systems and online payments for physical shops across Europe, sold with on-site installation and 24/7 support. One flat rate on every card type: 1.49% on the terminal, 1.69% on the POS tiers, with daily payouts and no monthly subscription."
  },
@@ -5329,5 +5329,12 @@
   "domain": "explee.com",
   "desc": "AI outbound tool that turns a website into campaigns, companies, decision makers and draft cold emails, with a $30 trial credit.",
   "link": "https://explee.com/?utm_source=Daniel+Haket&utm_medium=affiliate&utm_campaign=Explee&ref=daniel90"
+ },
+ {
+  "name": "Zenfolio",
+  "category": "Operations & Workflow",
+  "domain": "zenfolio.com",
+  "desc": "Photo gallery and client delivery platform with proofing, a website, print selling and bookings on higher plans, with a 14-day trial.",
+  "link": "https://zenfolio.com/"
  }
 ]
