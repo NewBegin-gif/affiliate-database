@@ -1210,7 +1210,7 @@
   "category": "IT & Productivity",
   "domain": "foxit.com",
   "desc": "PDF editing, OCR and organising priced under Acrobat, per user per year for the desktop editor or Editor+, which now bundles Foxit eSign. A perpetual licence is also sold, and the AI Assistant is a separate add-on.",
-  "link": "https://partnerstack.foxit.com/9nxma1w823gf",
+  "link": "https://www.foxit.com/pdf-editor/",
   "replaces": "Adobe Acrobat"
  },
  {
@@ -4083,7 +4083,7 @@
   "category": "Developer Tools",
   "domain": "pulsemonitor.io",
   "desc": "Uptime monitoring for developers and small teams: HTTP, API, port, keyword and SSL checks with incident history, plus a built-in SEO site audit; free plan with 50 monitors and a paid plan for 1-minute checks, webhooks, status pages and heartbeats.",
-  "link": "https://pulsemonitor.io?aff=6NyDVn"
+  "link": "https://www.creem.io/affiliate?code=AFFYENYSMPMP"
  },
  {
   "name": "FeedbackGate",
@@ -5327,7 +5327,7 @@
   "name": "Explee",
   "category": "Sales & CRM",
   "domain": "explee.com",
-  "desc": "AI outbound tool that turns a website into campaigns, companies, decision makers and draft cold emails, with a $30 trial credit.",
+  "desc": "AI outbound tool that turns a website into campaigns, companies, decision makers and draft cold emails, with a trial credit.",
   "link": "https://explee.com/?utm_source=Daniel+Haket&utm_medium=affiliate&utm_campaign=Explee&ref=daniel90"
  },
  {
@@ -5336,5 +5336,12 @@
   "domain": "zenfolio.com",
   "desc": "Photo gallery and client delivery platform with proofing, a website, print selling and bookings on higher plans, with a 14-day trial.",
   "link": "https://zenfolio.com/"
+ },
+ {
+  "name": "HireHawk",
+  "category": "HR & People",
+  "domain": "hirehawk.com",
+  "desc": "Staffing agency that recruits, vets and places remote global staff on a monthly rate or US employees for a one-time fee.",
+  "link": "https://share.hirehawk.com/8bvalrdwcuu0"
  }
 ]
