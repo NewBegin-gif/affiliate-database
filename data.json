@@ -270,7 +270,7 @@
   "name": "Attribuly",
   "category": "Growth & Revenue",
   "domain": "attribuly.com",
-  "link": "https://platform.shoffi.app/r/rl_eroQWgHx",
+  "link": "https://attribuly.com",
   "desc": "Recovers abandoned carts Klaviyo misses: identifies visitors, syncs intent signals back into Klaviyo and lets an AI agent send a personalised recovery email.",
   "platform": "shopify"
  },
@@ -4560,7 +4560,7 @@
   "category": "Business Operations",
   "domain": "futureskillsacademy.com",
   "desc": "Self-paced online AI training with accredited certification programs, a career counselor on the top plan and team plans with an admin dashboard.",
-  "link": "https://www.awin1.com/cread.php?awinmid=77122&awinaffid=2880219"
+  "link": "https://futureskillsacademy.com/"
  },
  {
   "name": "B12",
@@ -5343,5 +5343,33 @@
   "domain": "hirehawk.com",
   "desc": "Staffing agency that recruits, vets and places remote global staff on a monthly rate or US employees for a one-time fee.",
   "link": "https://share.hirehawk.com/8bvalrdwcuu0"
+ },
+ {
+  "name": "Squatio",
+  "category": "E-commerce",
+  "domain": "squatio.com",
+  "desc": "Amazon FBA research tools: keyword search, niche and product research, ASIN lookups and PPC optimisation, with a 7-day free trial.",
+  "link": "https://www.awin1.com/awclick.php?mid=131012&id=2880219"
+ },
+ {
+  "name": "Replo",
+  "category": "Marketing",
+  "domain": "replo.app",
+  "desc": "AI landing page and store builder: an AI agent builds and publishes pages, with built-in analytics, a free plan and paid plans that add a custom domain.",
+  "link": "https://try.replo.app/ai-builder-marketplace"
+ },
+ {
+  "name": "Proton Pass",
+  "category": "IT & Productivity",
+  "domain": "proton.me",
+  "desc": "Password manager and hide-my-email alias service from the makers of Proton Mail: logins, notes and cards on all devices, a free plan with 10 aliases, and paid plans.",
+  "link": "https://now.getproton.me/7qp75yylnzqm-4xmm0u"
+ },
+ {
+  "name": "Firstbase",
+  "category": "Financial Operations",
+  "domain": "firstbase.io",
+  "desc": "US company formation and compliance for founders: Delaware or Wyoming incorporation, EIN setup, a registered agent, a mail address and a business bank account through a partner.",
+  "link": "https://get.firstbase.io/hrhv8blqyt1m"
  }
 ]
