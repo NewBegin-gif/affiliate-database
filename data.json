@@ -5392,5 +5392,12 @@
   "domain": "sign.plus",
   "desc": "E-signatures with per-user plans, qualified signatures and a separately priced API. Part of the Alohi suite.",
   "link": "https://ref.alohi.com/i94t0wafno1b"
+ },
+ {
+  "name": "DataForSEO",
+  "category": "Developer Tools",
+  "domain": "dataforseo.com",
+  "desc": "SEO data API with pay-as-you-go pricing: Google SERPs, keyword data and backlinks per request, plus an MCP server for AI assistants.",
+  "link": "https://try.dataforseo.com/lh28moemsx3v"
  }
 ]
