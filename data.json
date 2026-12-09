@@ -5378,5 +5378,19 @@
   "domain": "postplanify.com",
   "desc": "Social media scheduler for agencies: one calendar, drafts, bulk scheduling, analytics and a shared inbox across ten platforms plus Telegram, priced per client workspace with unlimited users.",
   "link": "https://postplanify.com?via=aibuildermarketplace"
+ },
+ {
+  "name": "Fax.Plus",
+  "category": "Operations & Workflow",
+  "domain": "fax.plus",
+  "desc": "Online faxing from the browser or phone, with an API and an MCP server for AI assistants. Part of the Alohi suite.",
+  "link": "https://ref.alohi.com/lgc1tc"
+ },
+ {
+  "name": "Sign.Plus",
+  "category": "Operations & Workflow",
+  "domain": "sign.plus",
+  "desc": "E-signatures with per-user plans, qualified signatures and a separately priced API. Part of the Alohi suite.",
+  "link": "https://ref.alohi.com/i94t0wafno1b"
  }
 ]
