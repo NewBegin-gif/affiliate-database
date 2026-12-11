@@ -5399,5 +5399,12 @@
   "domain": "dataforseo.com",
   "desc": "SEO data API with pay-as-you-go pricing: Google SERPs, keyword data and backlinks per request, plus an MCP server for AI assistants.",
   "link": "https://try.dataforseo.com/lh28moemsx3v"
+ },
+ {
+  "name": "Monid",
+  "category": "Developer Tools",
+  "domain": "monid.ai",
+  "desc": "One API key and one prepaid balance that give AI agents access to data and media tools, paid per call with no subscription.",
+  "link": "https://monid.ai?fpr=daniel-97b49a"
  }
 ]
