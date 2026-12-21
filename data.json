@@ -5450,5 +5450,21 @@
   "domain": "myfactory.com",
   "desc": "Cloud ERP from Germany for small trade and production firms: finance, e invoicing, CRM, stock, production planning and a POS till as modules, with a 30 day free trial.",
   "link": "https://affiliate.myfactory.com/uhxk7p8796i6"
+ },
+ {
+  "name": "langify",
+  "category": "E-commerce",
+  "domain": "langify-app.com",
+  "desc": "Shopify translation app: translate products, pages and theme text by hand for free in up to 5 languages, with machine and bulk translation on paid plans.",
+  "link": "https://platform.shoffi.app/r/rl_91L8UwXw",
+  "platform": "shopify"
+ },
+ {
+  "name": "Easy Popups on Exit Intent",
+  "category": "E-commerce",
+  "domain": "apps.qodebites.com",
+  "desc": "Shopify popup app that shows an offer when a visitor goes to leave, on a timer or both, with a visual editor, A/B testing and a dashboard of views, clicks, orders and revenue.",
+  "link": "https://apps.qodebites.com/",
+  "platform": "shopify"
  }
 ]
