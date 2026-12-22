@@ -3189,7 +3189,7 @@
   "category": "Growth & Revenue",
   "domain": "vistasocial.com",
   "desc": "Unified social media management and publishing. Schedule posts, manage conversations, and track analytics across all your brand accounts.",
-  "link": "https://vistasocial.com/",
+  "link": "https://vistasocial.com?fpr=daniel-a5d000",
   "replaces": "Hootsuite"
  },
  {
@@ -5474,5 +5474,19 @@
   "desc": "Shopify app that lets customers upload images and files on product pages, with the file link added to the cart line and an uploads list in the app admin.",
   "link": "https://platform.shoffi.app/r/rl_lmptMQR6",
   "platform": "shopify"
+ },
+ {
+  "name": "HProxy",
+  "category": "IT & Productivity",
+  "domain": "hproxy.com",
+  "desc": "Proxy provider that sells residential proxies, including a Residential Premium product.",
+  "link": "https://hproxy.com/?coupon=AIBUILDERMARKETPLACE20"
+ },
+ {
+  "name": "Yoya",
+  "category": "Operations & Workflow",
+  "domain": "yoya.ai",
+  "desc": "AI meeting booking tool: guests book through a chat, each booking comes with a short brief, and it connects to Google Calendar with Meet.",
+  "link": "https://yoya.ai/"
  }
 ]
