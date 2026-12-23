@@ -5517,5 +5517,34 @@
   "domain": "sellproof.setuplabco.com",
   "desc": "Desktop app that checks Meta's Ad Library in 28 European markets and gives a PASS, UNSURE or FAIL verdict on a product, with competitor prices and their best ads.",
   "link": "https://sellproof.setuplabco.com?aff=6NyDVn"
+ },
+ {
+  "name": "Staff Time Tracker",
+  "category": "HR & People",
+  "domain": "stafftimetracker.org",
+  "desc": "Employee time tracking for remote, hybrid and in office teams, with timesheets, attendance and project time tracking.",
+  "link": "https://www.awin1.com/cread.php?awinmid=131907&awinaffid=2880219"
+ },
+ {
+  "name": "CutBay",
+  "category": "Video & Audio",
+  "domain": "cutbay.ai",
+  "desc": "AI video agent that turns prompts, URLs, documents and slides into videos through a chat interface.",
+  "link": "https://www.awin1.com/cread.php?awinmid=131741&awinaffid=2880219"
+ },
+ {
+  "name": "Dashform",
+  "category": "Website Builders",
+  "domain": "getaiform.com",
+  "desc": "AI form builder that turns a written description into a form with logic, replies and voice, with a free plan.",
+  "link": "https://getaiform.com/"
+ },
+ {
+  "name": "Platmart Bulk Price Editor",
+  "category": "E-commerce",
+  "domain": "platmart.io",
+  "desc": "Shopify app for bulk price edits, scheduled sales and price rollback, store-wide or by collection, tag, product or variant.",
+  "link": "https://platform.shoffi.app/r/rl_2ntfEWJU",
+  "platform": "shopify"
  }
 ]
