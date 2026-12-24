@@ -798,7 +798,7 @@
   "category": "E-commerce",
   "domain": "consentmo.com",
   "desc": "Shopify consent app that geolocates the visitor and shows the right GDPR, CCPA, PIPEDA or LGPD banner, with Google Consent Mode v2 and Meta, Microsoft and TikTok signals, cookie scanning and data-request pages, plus an accessibility widget and scanner from the Plus tier. Banner impressions are unlimited on every tier.",
-  "link": "https://www.consentmo.com/",
+  "link": "https://platform.shoffi.app/r/rl_ZyHb2TCa",
   "platform": "shopify"
  },
  {
@@ -1172,7 +1172,7 @@
  {
   "name": "Flatpay",
   "domain": "flatpay.com",
-  "link": "https://www.flatpay.com",
+  "link": "https://www.flatpay.com/en-gb/pricing",
   "category": "Financial Operations",
   "desc": "Card terminals, POS systems and online payments for physical shops across Europe, sold with on-site installation and 24/7 support. One flat rate on every card type: 1.49% on the terminal, 1.69% on the POS tiers, with daily payouts and no monthly subscription."
  },
@@ -1838,7 +1838,7 @@
   "name": "Modge",
   "category": "HR & People",
   "domain": "modge.com",
-  "desc": "Desktop time tracking and workforce analytics for remote and hybrid teams: automatic hours, app and URL classification, shift adherence, leave, payroll-ready timesheets and Stripe invoicing. 14-day trial, no card.",
+  "desc": "Desktop time tracking and workforce analytics for remote and hybrid teams: automatic hours, app and URL classification, shift adherence, leave, payroll-ready timesheets and Stripe invoicing. 14-day trial; a card is asked at sign-up and charged from day 15.",
   "link": "https://get.modge.com/ryba396aujtj"
  },
  {
@@ -2130,7 +2130,7 @@
   "name": "Plansom",
   "category": "Operations & Workflow",
   "domain": "plansom.com",
-  "desc": "AI-assisted planning for tasks, goals and team collaboration. A smaller player next to Asana and ClickUp, with fewer integrations and less third-party support around it. No public price: plans show only after signing in.",
+  "desc": "AI-assisted planning for tasks, goals and team collaboration. A smaller player next to Asana and ClickUp, with fewer integrations and less third-party support around it. The free plan has no AI; paid plans start at €10 per user a month.",
   "link": "https://get.plansom.com/rbq5isz20va4",
   "replaces": "Asana"
  },
@@ -2208,7 +2208,7 @@
   "category": "IT & Productivity",
   "domain": "proton.me",
   "desc": "End-to-end encrypted cloud storage from a Swiss provider. Because Proton cannot read your files there is no server-side search inside documents, integrations are thinner, and losing your credentials without recovery loses the data.",
-  "link": "https://now.getproton.me/xtd5ynchlrma",
+  "link": "https://now.getproton.me/bw66mtx7s45z-rlxc4m",
   "replaces": "Dropbox"
  },
  {
@@ -2862,7 +2862,7 @@
   "name": "Synthesia",
   "category": "Operations & Workflow",
   "domain": "synthesia.io",
-  "desc": "AI avatar video for training, explainers and onboarding: type a script, no camera or actors needed. Re-generating an edit spends the minutes again.",
+  "desc": "AI avatar video for training, explainers and onboarding: type a script, no camera or actors needed. An edit is charged for the new seconds only.",
   "link": "https://www.synthesia.io/?via=daniel-haket",
   "replaces": "HeyGen"
  },
@@ -3071,7 +3071,7 @@
   "category": "Operations & Workflow",
   "domain": "turbotic.com",
   "desc": "Enterprise automation orchestration. Manage all of your RPA, AI and scripts from a single control tower.",
-  "link": "https://try.turbotic.com/9bsnqewlv0qm"
+  "link": "https://turbotic.com/"
  },
  {
   "name": "Typewise",
@@ -3499,7 +3499,7 @@
   "name": "Influencer Hero",
   "category": "Marketing",
   "domain": "influencer-hero.com",
-  "desc": "Influencer marketing platform combining AI creator discovery, automated outreach, an influencer CRM, UGC tracking and affiliate management on one record per creator, with 45-plus native integrations and payouts run through bank debit at 0.1-0.4% rather than 2-3% card fees. Every plan carries the full toolset; the ladder is gated on quota and seats. A reach-out is counted once when a new influencer is first contacted, and all later messaging with that creator is unlimited. Three-month minimum on every plan and no free trial.",
+  "desc": "Influencer marketing platform combining AI creator discovery, automated outreach, an influencer CRM, UGC tracking and affiliate management on one record per creator, with 45-plus native integrations and payouts run through bank debit at 0.1-0.4% rather than 2-3% card fees. The ladder is gated mainly on quota and seats; invitation forms and combined campaign reporting start at Pro. A reach-out is counted once when a new influencer is first contacted, and all later messaging with that creator is unlimited. Three-month minimum on every plan and no free trial.",
   "link": "https://influencerhero.partnerlinks.io/jkswf1mg3zyf-b9bh0a"
  },
  {
@@ -3520,7 +3520,7 @@
   "name": "rePete",
   "category": "E-commerce",
   "domain": "repete.me",
-  "desc": "Shopify app by Bold that predicts when each customer is due to reorder and nudges them at that moment by email, SMS, WhatsApp or on-site, with a one-click Smart Cart and tiered loyalty discounts instead of a subscription. Priced purely on results: free to install, then 3% of reorders completed within 24 hours of a nudge, 1% within seven days, and 5% on anything added beyond the reorder product, with no SMS, email, per-contact, push or app fees and no minimum. There is no ceiling and no volume discount either, so the bill scales with the result indefinitely. Launched 4 July 2025, with nine reviews.",
+  "desc": "Shopify app by Bold that predicts when each customer is due to reorder and nudges them at that moment by email, SMS, WhatsApp or on-site, with a one-click Smart Cart and tiered loyalty discounts instead of a subscription. Priced purely on results: free to install, then 3% of reorders completed within 24 hours of a nudge, 1% within seven days, and 5% on anything added beyond the reorder product, with no SMS, email, per-contact, push or app fees and no minimum. There is no volume discount either, and the bill scales with the result up to $20,000 a month. Launched 4 July 2025, with nine reviews.",
   "link": "https://platform.shoffi.app/r/rl_tsd9mx5J",
   "platform": "shopify"
  },
@@ -5384,7 +5384,7 @@
   "category": "Operations & Workflow",
   "domain": "fax.plus",
   "desc": "Online faxing from the browser or phone, with an API and an MCP server for AI assistants. Part of the Alohi suite.",
-  "link": "https://ref.alohi.com/lgc1tc"
+  "link": "https://ref.alohi.com/i94t0wafno1b"
  },
  {
   "name": "Sign.Plus",
@@ -5464,7 +5464,7 @@
   "category": "E-commerce",
   "domain": "apps.qodebites.com",
   "desc": "Shopify popup app that shows an offer when a visitor goes to leave, on a timer or both, with a visual editor, A/B testing and a dashboard of views, clicks, orders and revenue.",
-  "link": "https://apps.qodebites.com/",
+  "link": "https://platform.shoffi.app/r/rl_62jKhpKl",
   "platform": "shopify"
  },
  {
