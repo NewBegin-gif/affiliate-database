@@ -225,7 +225,7 @@
   "name": "Aspire",
   "category": "Financial Operations",
   "domain": "aspireapp.com",
-  "desc": "Finance stack for global businesses: multi-currency accounts (30+ currencies), corporate cards with 1.2% cashback, expense management, bill pay, payments and payroll, with AI fraud detection and multi-admin approval workflows.",
+  "desc": "Finance stack for global businesses: multi-currency accounts (30+ currencies), corporate cards with 1% cashback on the Scale and Max plans, expense management, bill pay, payments and payroll, with AI fraud detection and multi-admin approval workflows.",
   "link": "https://partners.aspireapp.com/AIBuilder"
  },
  {
@@ -677,7 +677,7 @@
   "name": "Clay",
   "category": "Growth & Revenue",
   "domain": "clay.com",
-  "desc": "Waterfall enrichment and custom research workflows for go-to-market teams. It enriches rather than sends, so you still need a separate email tool.",
+  "desc": "Waterfall enrichment and custom research workflows for go-to-market teams. It is mainly an enrichment engine, with its own cold email Sequencer.",
   "link": "https://clay.com",
   "replaces": "ZoomInfo"
  },
@@ -724,7 +724,7 @@
   "name": "CloudTask",
   "category": "HR & People",
   "domain": "cloudtask.com",
-  "desc": "Managed marketplace for LATAM go-to-market hires (SDRs, BDRs and similar), with payroll and compliance handled. Direct Hire instead costs 30% of first-year salary.",
+  "desc": "Managed marketplace for LATAM go-to-market hires (SDRs, BDRs and similar), with payroll and compliance handled. Direct Hire instead costs a one-time 20% to 30% of first-year base salary.",
   "link": "https://get.cloudtask.com/6puug6ro1f8e"
  },
  {
@@ -819,7 +819,7 @@
   "name": "CrankWheel",
   "category": "Communication & Voice",
   "domain": "crankwheel.com",
-  "desc": "No-download screen sharing for sales calls: a prospect clicks a link and sees your screen on any device. Deliberately narrow, with no video conferencing, webinars or collaboration.",
+  "desc": "No-download screen sharing for sales calls: a prospect clicks a link and sees your screen on any device. Deliberately narrow, with only small-group video calls and no webinars.",
   "link": "https://try.crankwheel.com/0coqsbab00ua"
  },
  {
@@ -834,7 +834,7 @@
   "name": "Credit Repair Cloud",
   "category": "Financial Operations",
   "domain": "creditrepaircloud.com",
-  "desc": "Software for running a credit-repair business: client management, dispute automation and letter workflows. It is not a tool for repairing your own credit.",
+  "desc": "Software for running a credit-repair business: client management, dispute automation and letter workflows. A separate $49 a month Personal plan is for repairing your own credit.",
   "link": "https://get.creditrepaircloud.com/rzjqacc3xbwo"
  },
  {
@@ -1078,7 +1078,7 @@
   "name": "Evey Events",
   "category": "E-commerce",
   "domain": "evey.io",
-  "desc": "Sell event tickets straight from your Shopify store: unlimited events and ticket types, QR check-in, attendee data at checkout.",
+  "desc": "Sell event tickets straight from your Shopify store: unlimited events, QR check-in, attendee data at checkout.",
   "link": "https://try.zenpire.tech/0q1b2gyoqkyy-8p8s0e"
  },
  {
@@ -1194,7 +1194,7 @@
   "name": "Flocksy",
   "category": "Growth & Revenue",
   "domain": "flocksy.com",
-  "desc": "A dedicated creative team for one flat monthly fee. Unlimited graphic design, video editing, motion graphics and web design, so your marketing never waits on a freelancer.",
+  "desc": "A dedicated creative team for one flat monthly fee. Graphic design, video editing, motion graphics and web design, within a set number of hours a month.",
   "link": "https://join.flocksy.com/gkm4cd2nj6km"
  },
  {
@@ -1777,7 +1777,7 @@
   "name": "Meeri",
   "domain": "meeritech.com",
   "category": "Marketing",
-  "desc": "Shopify app that recovers abandoned carts with AI-written web push notifications instead of email or SMS. No address or phone is needed to subscribe, and there is no commission on recovered revenue.",
+  "desc": "Shopify app that recovers abandoned carts with AI-written web push notifications, with an email allowance beside them. No address or phone is needed to subscribe to push, and there is no commission on recovered revenue.",
   "link": "https://platform.shoffi.app/r/rl_vSqzYDCx",
   "platform": "shopify"
  },
@@ -2051,13 +2051,13 @@
   "domain": "partnerstack.com",
   "link": "https://try.partnerstack.com/oj4obett8k3n",
   "category": "Marketing",
-  "desc": "The partner platform we run our own 58 programmes on: affiliate tracking, lead and deal registration, partner payments and a marketplace where B2B partners find you. Quote-only at every tier."
+  "desc": "The partner platform we run our own 58 programmes on: affiliate tracking, lead and deal registration, partner payments and a marketplace where B2B partners find you. Quote-only on the main plans; the self-serve Spark option is $0 a month plus a 10% fee on commissions."
  },
  {
   "name": "Passpack",
   "category": "IT & Productivity",
   "domain": "passpack.com",
-  "desc": "Team password manager for small businesses and MSPs. Store, share and organize credentials with zero-knowledge encryption, role-based access, MFA, device registration, full audit trails and shared team vaults, at a low per-user price. An iOS app arrived in August 2026; Android is announced but not yet out.",
+  "desc": "Team password manager for small businesses and MSPs. Store, share and organize credentials with zero-knowledge encryption, role-based access, MFA, device registration, full audit trails and shared team vaults, at a low per-user price. An iOS app arrived in August 2026 and an Android app was on Google Play by November 2026.",
   "link": "https://try.passpack.com/1ueahem79erx",
   "replaces": "1Password"
  },
@@ -2314,7 +2314,7 @@
   "name": "Reclaim.ai",
   "category": "Operations & Workflow",
   "domain": "reclaim.ai",
-  "desc": "Auto-schedules tasks, habits and meetings around your stated priorities. Google Calendar-first, so Outlook-heavy teams are out, and the free tier is limited.",
+  "desc": "Auto-schedules habits and meetings around your stated priorities, and suggests tasks during your free Focus Time. Google Calendar-first, so Outlook-heavy teams are out, and the free tier is limited.",
   "link": "https://go.reclaim.ai/puu4y5wv8xfj"
  },
  {
@@ -2447,7 +2447,7 @@
   "name": "Scrolly",
   "category": "E-commerce",
   "domain": "effectify.io",
-  "desc": "Free Shopify app from Effectify that adds a customizable floating back-to-top button and, optionally, infinite scroll on collection pages, with no code and no paid tier. The button is a safe convenience; the infinite scroll replaces the paginated collection URLs crawlers use, so it is a merchandising decision rather than a styling one.",
+  "desc": "Free Shopify app from Effectify that adds a customizable floating back-to-top button and, optionally, infinite scroll on collection pages, with no code. Infinite scroll is on the $4.99 a month Unlimited plan. The button is a safe convenience; the infinite scroll replaces the paginated collection URLs crawlers use, so it is a merchandising decision rather than a styling one.",
   "link": "https://effectify.io/",
   "platform": "shopify"
  },
@@ -2455,7 +2455,7 @@
   "name": "Seamless.ai",
   "category": "Growth & Revenue",
   "domain": "seamless.ai",
-  "desc": "B2B contact database with AI list-building, plus an MCP server so Claude or ChatGPT can run the searching and enrichment. Nothing above the free plan (1 user, 50 credits) carries a published price; the only quantity their FAQ names is a Pro floor of 10,000 annual credits. Independent tests put deliverability near 74%, and contracts auto-renew with 30-60 days' notice to cancel.",
+  "desc": "B2B contact database with AI list-building, plus an MCP server so Claude or ChatGPT can run the searching and enrichment. Nothing above the free plan (1 user, 50 credits) carries a published price; its help centre states 250 credits a month on Basic and 10,000 on Pro. Independent tests put deliverability near 74%, and the help centre asks contract accounts for 60 days' notice to cancel.",
   "link": "https://get.seamless.ai/gleubirgjgj8",
   "replaces": "ZoomInfo"
  },
@@ -2472,7 +2472,7 @@
   "category": "E-commerce",
   "domain": "securification.ai",
   "link": "https://platform.shoffi.app/r/rl_7qblcw5i",
-  "desc": "Country blocker and fraud filter for Shopify: blocks countries, IP ranges, bots, VPNs and risky emails at checkout, and holds suspicious orders automatically.",
+  "desc": "Country blocker and fraud filter for Shopify: blocks countries, IP ranges, bots, VPNs and risky emails at checkout, and flags suspicious orders, which you then hold or cancel yourself.",
   "platform": "shopify"
  },
  {
@@ -2533,7 +2533,7 @@
   "domain": "seospace.co",
   "link": "https://www.seospace.co/?red=aibuil",
   "category": "Marketing",
-  "desc": "SEO tool built exclusively for Squarespace, delivered as a Chrome extension paired with a web dashboard. The extension runs inside the Squarespace editor and on live pages, scoring each page and saying in plain language what to change and where the setting lives; the dashboard adds site-wide audits, keyword rank tracking, backlink and competitor data, local SEO tools and scheduled white-label PDF client reports. Pricing is keyed to the number of websites rather than seats, which is why it suits freelancers and studios managing client sites."
+  "desc": "SEO tool built exclusively for Squarespace, delivered as a Chrome extension paired with a web dashboard. The extension runs inside the Squarespace editor and on live pages, scoring each page and saying in plain language what to change and where the setting lives; the dashboard adds site-wide audits, keyword rank tracking, backlink and competitor data, local SEO tools and scheduled PDF client reports. Pricing is keyed to the number of websites rather than seats, which is why it suits freelancers and studios managing client sites."
  },
  {
   "name": "SEOmatic",
@@ -2616,7 +2616,7 @@
   "domain": "signalhouse.io",
   "link": "https://try.signalhouse.io/wqnlthk1tjwi",
   "category": "Communication & Voice",
-  "desc": "SMS and Voice API positioned as a Twilio alternative. A2P 10DLC fees are published; voice rates are not."
+  "desc": "SMS and Voice API positioned as a Twilio alternative. A2P 10DLC fees and voice rates are both published."
  },
  {
   "name": "Signeasy",
@@ -2674,7 +2674,7 @@
   "category": "E-commerce",
   "domain": "neezon.com",
   "link": "https://neezon.com/",
-  "desc": "Shopify discount engine for the rules the native one cannot express: capped and fixed-amount discounts that hold up across currencies, tiers by quantity, subtotal or weight, BXGY, gifts and mix-and-match, targeted by product, customer, cart, market, country or company. Each tier includes two discounts at the level above. Launched January 2025, six reviews as of 4 Sep 2026.",
+  "desc": "Shopify discount engine for the rules the native one cannot express: capped and fixed-amount discounts that hold up across currencies, tiers by quantity, subtotal or weight, BXGY, gifts and mix-and-match, targeted by product, customer, cart, market, country or company. Launched January 2025, six reviews as of 4 Sep 2026.",
   "platform": "shopify"
  },
  {
@@ -2995,7 +2995,7 @@
   "name": "Tidio",
   "category": "Customer Support",
   "domain": "tidio.com",
-  "desc": "Live chat, ticketing and the Lyro AI agent in one platform: AI answers routine questions from your own data, hands the rest to the team with context, and Flows chase leads proactively. Lyro also plugs into Zendesk, Intercom, Salesforce and 20+ platforms without migration, but only on Premium.",
+  "desc": "Live chat, ticketing and the Lyro AI agent in one platform: AI answers routine questions from your own data, hands the rest to the team with context, and Flows chase leads proactively. Lyro also plugs into Zendesk, Intercom, Salesforce and 20+ platforms without migration, on the Plus and Premium plans.",
   "link": "https://affiliate.tidio.com/n4o3znrjj9vm"
  },
  {
@@ -3204,7 +3204,7 @@
   "name": "Voye",
   "category": "Communication & Voice",
   "domain": "voyedatapool.com",
-  "desc": "Pooled eSIM data for travelling teams, billed on actual usage rather than prepaid bundles, with per-user spend controls. Coverage and speed vary by country and carrier partner, so pilot your heaviest routes first; the vendor's roaming-savings figures stay claims until your invoice confirms them.",
+  "desc": "Pooled eSIM data for travelling teams, shared across the team, with per-user spend controls. Coverage and speed vary by country and carrier partner, so pilot your heaviest routes first; the vendor's roaming-savings figures stay claims until your invoice confirms them.",
   "link": "https://affiliate.voyedatapool.com/1hxkqaqeqiow"
  },
  {
@@ -3270,7 +3270,7 @@
   "domain": "wegic.ai",
   "link": "https://try.wegic.ai/4ewzds",
   "category": "Design & Content",
-  "desc": "AI website builder that generates and hosts sites from a conversation, credit-based, with custom domains and code export on higher tiers. Wegic's own help center documents images only by upload or external URL; the built-in image generation the vendor promotes, including a product-photo-to-product-page pass, is not in that documentation, and our visitor-mode test on 5 November 2026 did not cover it. A one-click optimize pass audits a published site for SEO and site-health problems and applies the fixes itself. It was vendor-announced in July 2026, and we have not tested it."
+  "desc": "AI website builder that generates and hosts sites from a conversation, credit-based, with custom domains and code export on higher tiers. It can generate images for sections of the site, such as hero banners and backgrounds, according to its help center; our visitor-mode test on 5 November 2026 did not cover that. A one-click optimize pass audits a published site for SEO and site-health problems and applies the fixes itself. It was vendor-announced in July 2026, and we have not tested it."
  },
  {
   "name": "WhatConverts",
@@ -3313,7 +3313,7 @@
   "domain": "woodpecker.co",
   "link": "https://woodpecker.co/?red=aibuil",
   "category": "Sales & CRM",
-  "desc": "Cold email and LinkedIn outreach platform priced by contacted prospects, with unlimited team seats and email accounts, built-in warm-ups, deliverability tooling and a lead finder."
+  "desc": "Cold email and LinkedIn outreach platform priced by emails sent, with unlimited team seats and email accounts, built-in warm-ups, deliverability tooling and a lead finder."
  },
  {
   "name": "World Businesses for Sale",
@@ -3438,7 +3438,7 @@
   "name": "Dynasort",
   "category": "E-commerce",
   "domain": "dynasort.io",
-  "desc": "Shopify app that re-sorts collections, variant lists, search results and upsell blocks automatically, using recipes built from 60+ signals such as sales, margin, inventory and reviews.",
+  "desc": "Shopify app that re-sorts collections, variant lists, search results and upsell blocks automatically, using recipes built from 40+ signals such as sales, margin, inventory and reviews.",
   "link": "https://dynasort.io/",
   "platform": "shopify"
  },
@@ -3492,7 +3492,7 @@
   "name": "TestDriver.ai",
   "category": "Developer Tools",
   "domain": "testdriver.ai",
-  "desc": "AI QA engineer that lives in GitHub: mention @testdriverai in a pull request or issue and it starts a real desktop sandbox, runs your application, writes and runs an end-to-end UI test, posts a recording, and commits the test file to your repository, then reruns it on every pull request that touches the same ground. Tests are written against behaviour rather than selectors (find “signup button”, assert “dashboard is visible”). Covers web apps, Chrome and VSCode extensions, Windows desktop and Linux; Mac, iOS and Android are Enterprise-only and marked coming soon. By Haxor Inc.",
+  "desc": "AI QA engineer that lives in GitHub: mention @testdriverai in a pull request or issue and it starts a real desktop sandbox, runs your application, writes and runs an end-to-end UI test, posts a recording, and commits the test file to your repository, then reruns it on every pull request that touches the same ground. Tests are written against behaviour rather than selectors (find “signup button”, assert “dashboard is visible”). Covers web apps, Chrome and VSCode extensions on Linux; Windows and Mac desktop apps need Enterprise. By Haxor Inc.",
   "link": "https://get.testdriver.ai/gc1hssxgvwa8"
  },
  {
@@ -3513,7 +3513,7 @@
   "name": "Poptin",
   "category": "Growth & Revenue",
   "domain": "poptin.com",
-  "desc": "Popups, forms and coupons with a drag-and-drop editor, exit-intent and cart triggers, A/B testing, 70-plus native integrations and an email-marketing side with campaigns, automations and segments. Metered on unique monthly visitors, counted once per browser per 30 days. Sold two ways: a popup-only product priced by visitors, or Emails & Poptins priced by the size of your email list.",
+  "desc": "Popups, forms and coupons with a drag-and-drop editor, exit-intent and cart triggers, A/B testing, 70-plus native integrations and an email-marketing side with campaigns, automations and segments. Metered on unique monthly visitors, counted once per browser per 30 days. Sold as Emails & Poptins, priced by the size of your email list; the popup-only plans are no longer on the pricing page (read 21 December 2026).",
   "link": "https://www.poptin.com/?poptin_apt=t7lco61eiammplXlcazrdolbeunkieaiacd6rte"
  },
  {
@@ -3700,7 +3700,7 @@
   "name": "SalesTarget.ai",
   "category": "Sales & CRM",
   "domain": "salestarget.ai",
-  "desc": "B2B outbound platform combining a lead database of 840M+ professional profiles with credit-based enrichment, cold email with no stated cap on connected inboxes (warmup covers 5 on the entry plan), LinkedIn automation, and a built-in CRM and dialer. Sold as separate modules or one bundle per team.",
+  "desc": "B2B outbound platform combining a lead database of 840M+ professional profiles with credit-based enrichment, cold email with up to 100 connected inboxes per workspace (warmup covers 5 on the entry plan), LinkedIn automation, and a built-in CRM and dialer. Sold as separate modules or one bundle per team.",
   "link": "https://salestarget.ai/?red=aibuil"
  },
  {
@@ -4296,7 +4296,7 @@
   "name": "CrossLoop",
   "category": "Video & Audio",
   "domain": "crossloop.ai",
-  "desc": "Turns a public web page into a narrated launch video in three formats (16:9, 9:16, 4:5) with captions and suggested social copy, sold as one-time credit packs instead of a subscription.",
+  "desc": "Turns a public web page into a narrated launch video, vertical (9:16) on the smallest pack and also 16:9 on the larger ones, sold as one-time credit packs instead of a subscription.",
   "link": "https://crossloop.si?aff=6NyDVn"
  },
  {
@@ -4333,7 +4333,7 @@
   "name": "Netart",
   "category": "IT & Productivity",
   "domain": "netart.com",
-  "desc": "Cloud hosting provider (NetArt Group) with CloudHosting plans that include a CDN, PHP, Node.js and several database engines, plus domains, business email, VPS, backup and SSL services.",
+  "desc": "Cloud hosting provider (NetArt Group) with CloudHosting plans that include PHP, Node.js and several database engines, a paid CDN option, plus domains, business email, VPS, backup and SSL services.",
   "link": "https://www.tkqlhce.com/click-101832528-15853292-1720817427000"
  },
  {
@@ -4398,7 +4398,7 @@
   "name": "Slasify",
   "category": "HR & People",
   "domain": "slasify.com",
-  "desc": "Employer of record, global contractor payments and global payroll for companies hiring in countries where they have no entity, sold through a quote with a dedicated account manager.",
+  "desc": "Employer of record and contractor payments for companies hiring in countries where they have no entity, plus global payroll for countries where they do, sold through a quote with a dedicated account manager.",
   "link": "https://slasify.com/"
  },
  {
@@ -4406,7 +4406,7 @@
   "category": "Growth & Revenue",
   "domain": "teachable.com",
   "desc": "Course and coaching platform for creators: build and sell courses, coaching, digital downloads and memberships with a built-in checkout, tax handling and iOS and Android student apps.",
-  "link": "https://partnerstack.teachable.com/5o2n1z4a4cbc"
+  "link": "https://teachable.com/"
  },
  {
   "name": "Acronis",
@@ -5098,7 +5098,7 @@
   "name": "Vibe",
   "category": "Marketing",
   "domain": "vibe.co",
-  "desc": "Self-serve streaming and connected TV advertising platform with a built-in video ad generator, no contract and a minimum daily spend.",
+  "desc": "Self-serve streaming and connected TV advertising platform with a built-in video ad generator and no contract.",
   "link": "https://vibe.partnerlinks.io/gdh5ycvf0w2f"
  },
  {
@@ -5240,7 +5240,7 @@
   "name": "AIIPWorld",
   "category": "IT & Productivity",
   "domain": "aiipworld.com",
-  "desc": "Render service that turns HTML or a URL into a PDF, a screenshot or Markdown from a web dashboard or an API, with a free plan of 100 credits a month and credit based paid plans.",
+  "desc": "Render service that turns HTML or a URL into a PDF or a screenshot from a web dashboard or an API (its URL to Markdown converter works in the web tool only), with a free plan of 100 credits a month and credit based paid plans.",
   "link": "https://aiipworld.com/"
  },
  {
