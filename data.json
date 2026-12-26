@@ -5546,5 +5546,12 @@
   "desc": "Shopify app for bulk price edits, scheduled sales and price rollback, store-wide or by collection, tag, product or variant.",
   "link": "https://platform.shoffi.app/r/rl_2ntfEWJU",
   "platform": "shopify"
+ },
+ {
+  "name": "Calcurates",
+  "category": "E-commerce",
+  "domain": "calcurates.com",
+  "desc": "Shopify shipping rate calculator: table rates by weight, size or postcode, live carrier rates and shipping rules.",
+  "link": "https://platform.shoffi.app/r/rl_xAQzFiio"
  }
 ]
